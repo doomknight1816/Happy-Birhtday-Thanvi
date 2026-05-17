@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Tanvi 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Screen 1: Happy Birthday -->
+    <div id="screen1" class="screen active">
+        <div class="classical-bg">
+            <h1>Happy Birthday Tanvi! 🥁🎶</h1>
+            <div class="dancers"></div>
+            <button id="next1" class="next-btn">→ Next</button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Challenges -->
+    <div id="screen2" class="screen">
+        <div class="challenge-container">
+            <h2>🎁 A Special Gift Awaits!</h2>
+            <p>Complete 3 Classical Challenges to Unlock Your Prize!</p>
+            <div class="challenges">
+                <button id="game1" class="challenge-btn">Challenge 1️⃣<br>Guess the Number</button>
+                <button id="game2" class="challenge-btn">Challenge 2️⃣<br>Memory Match</button>
+                <button id="game3" class="challenge-btn">Challenge 3️⃣<br>Who is Handsome?</button>
+            </div>
+            <div id="progress" class="progress">Progress: 0/3</div>
+        </div>
+    </div>
+
+    <!-- Game 1: Number Guess -->
+    <div id="game1-screen" class="screen game-screen">
+        <h2>Challenge 1: Guess the Sacred Number (0-10)</h2>
+        <div id="number-hint" class="hint"></div>
+        <div id="number-buttons" class="number-grid"></div>
+        <button id="back1" class="back-btn">← Back</button>
+    </div>
+
+    <!-- Game 2: Memory -->
+    <div id="game2-screen" class="screen game-screen">
+        <h2>Challenge 2: Memory Match</h2>
+        <div id="memory-board" class="memory-board"></div>
+        <div id="memory-moves">Moves: 0</div>
+        <button id="back2" class="back-btn">← Back</button>
+    </div>
+
+    <!-- Game 3: Quiz -->
+    <div id="game3-screen" class="screen game-screen">
+        <h2>Challenge 3: Who is the Most Handsome Man? 😎</h2>
+        <div class="quiz-options">
+            <button class="quiz-btn" data-answer="1">1. Hrithik Roshan</button>
+            <button class="quiz-btn" data-answer="2">2. Shah Rukh Khan</button>
+            <button class="quiz-btn" data-answer="3">3. Aditya Roy Kapur</button>
+            <button class="quiz-btn" data-answer="4">4. Mohammad Umar Shazil</button>
+        </div>
+        <button id="back3" class="back-btn">← Back</button>
+    </div>
+
+    <!-- Victory Screen -->
+    <div id="victory-screen" class="screen">
+        <div class="victory">
+            <h2>🎉 Congratulations Tanvi! 🏆</h2>
+            <p>You Mastered All 3 Challenges!</p>
+            <button id="claim-gift" class="next-btn">Claim Your Prize →</button>
+        </div>
+    </div>
+
+    <!-- Gift Screen -->
+    <div id="gift-screen" class="screen">
+        <div class="gift-container">
+            <h2>Here's Your Prize! 🎁</h2>
+            <div id="gift-box" class="gift-box">Click to Open!</div>
+            <div id="gift-note" class="gift-note hidden">
+                <div class="note">My Blessings Always With You! 🌟</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
